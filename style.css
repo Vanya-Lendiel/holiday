@@ -1,0 +1,41 @@
+body {
+    background-color: #0D0D0D;
+}
+
+.header {
+    background-color: black;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    height: 90px;
+}
+
+h1 {
+    color: #B3B3B3;
+    position: relative;
+    left: 30px;
+}
+
+a {
+    text-decoration: none;
+    color: #B3B3B3;
+}
+
+.about-us {
+    position: relative;
+    top: -50px;
+    left: 1350px;
+}
+
+.contacts {
+    position: relative;
+    top: -96px;
+    left: 1500px;
+}
+
+.forum {
+    position: relative;
+    top: -142.5px;
+    left: 1700px;
+}
